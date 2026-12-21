@@ -1,6 +1,6 @@
 // Only handle the public app shell inside this registration's scope.
 const prefix='poko-piano-shell-'
-const cacheName=prefix+'4be3fe729e473f'
+const cacheName=prefix+'b1de5be77a7c06'
 const base=self.registration.scope
 const files=['./','app.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable.png']
 const urls=files.map(path=>new URL(path,base).href)
